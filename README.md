@@ -1,16 +1,105 @@
-# React + Vite
+# Password Generator 🔐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Password Generator built with React and Tailwind CSS. The application generates secure random passwords based on user-selected criteria such as password length, numbers, and special characters.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Generate random passwords instantly
+* Customize password length (6–50 characters)
+* Include numbers in generated passwords
+* Include special characters in generated passwords
+* Copy generated password to clipboard
+* Responsive and modern UI using Tailwind CSS
+* Built using React Hooks (`useState`, `useEffect`, `useCallback`, and `useRef`)
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Tailwind CSS
+* JavaScript (ES6+)
+* Vite
 
-## Expanding the ESLint configuration
+## React Hooks Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### useState
+
+Manages:
+
+* Password length
+* Number inclusion option
+* Character inclusion option
+* Generated password
+
+### useCallback
+
+Optimizes:
+
+* Password generation function
+* Copy-to-clipboard functionality
+
+### useEffect
+
+Automatically generates a new password whenever settings change.
+
+### useRef
+
+References the password input field for copying text.
+
+## Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Iklak/password-generator.git
+```
+
+2. Navigate to the project directory
+
+```bash
+cd password-generator
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+## Usage
+
+1. Adjust the password length using the slider.
+2. Enable or disable numbers.
+3. Enable or disable special characters.
+4. Copy the generated password using the Copy button.
+
+## Learning Outcomes
+
+This project helped in understanding:
+
+* React Hooks
+* State Management
+* Event Handling
+* Clipboard API
+* Tailwind CSS Styling
+* Component Re-render Optimization
+
+## Future Enhancements
+
+* Add uppercase/lowercase selection
+* Password strength indicator
+* Toast notification after copying
+* Dark/Light theme toggle
+* Password history
+
+## Author
+
+**Iklakh Hussain**
+
+MCA Student | React Developer | Aspiring Software Engineer
+
